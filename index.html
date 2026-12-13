@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070a10">
-<meta name="description" content="HDCS 版本更新日志：5.4 → 6.9f15，全部版本改动一览，支持搜索与类型筛选。">
+<meta name="description" content="HDCS 版本更新日志：5.4 → 6.9f16，全部版本改动一览，支持搜索与类型筛选。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HDCS">
-<meta property="og:title" content="HDCS 版本更新日志 · 5.4 → 6.9f15">
-<meta property="og:description" content="31 个版本、103 条改动，支持搜索与类型筛选。">
+<meta property="og:title" content="HDCS 版本更新日志 · 5.4 → 6.9f16">
+<meta property="og:description" content="32 个版本、110 条改动，支持搜索与类型筛选。">
 <meta property="og:url" content="https://licoood.github.io/hdcs-changelog/">
 <meta property="og:image" content="https://licoood.github.io/hdcs-changelog/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<title>版本更新日志 · 5.4 → 6.9f15</title>
+<title>版本更新日志 · 5.4 → 6.9f16</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0f17'/%3E%3Cpath d='M16 7l7.5 9L16 25l-7.5-9z' fill='%23e6c07b'/%3E%3C/svg%3E">
 <style>
 /* =========================================================
@@ -573,6 +573,14 @@ mark{background:rgba(230,192,123,.24);color:var(--gold-2);border-radius:3px;padd
 6.9f15改版内容:
 1.削弱御用机括塔攻速与弹射速度，增加攻击
 2.削弱25%古族英雄群攻伤害上限（10w->7.5w），限制4个英雄
+6.9f16改版内容:
+1.移除1~8阶骑士的无敌
+2.皇家骑士与紫金骑士血量+25%（还原强度）
+3.14分钟重置夜晚
+4.白虎直升上古弓神改为直升小黑
+5.削弱邪恶奥义（DPS：-20%）
+6.还原冰兽的兽神和冰神
+7.调整10w模式古族商店的装备购买限时
 </script>
 
 <script>
@@ -586,7 +594,7 @@ mark{background:rgba(230,192,123,.24);color:var(--gold-2);border-radius:3px;padd
   var ORDER = ['buff', 'nerf', 'add', 'fix', 'remove', 'adjust'];
 
   /* 类型判定：按优先级匹配关键词，命中即停；同时出现增强/削弱时以先出现的为准 */
-  var BUFF_RE = /加强|增强|提高|提升|增幅|强化|大幅提高|增加\d|增加(?:攻击|血量|护甲|魔抗|射程|攻速|收入|收益|概率|伤害|强度|上限)|(?:概率|伤害|血量|护甲|魔抗|射程|攻速|收入|收益|强度|上限)增加|恢复.{0,8}(?:血量|收益|伤害|强度|收入)/;
+  var BUFF_RE = /加强|增强|提高|提升|增幅|强化|大幅提高|增加\d|增加(?:攻击|血量|护甲|魔抗|射程|攻速|收入|收益|概率|伤害|强度|上限)|(?:概率|伤害|血量|护甲|魔抗|射程|攻速|收入|收益|强度|上限)增加|(?:攻击|血量|护甲|魔抗|射程|攻速|收入|伤害)\s*\+\s*\d|恢复.{0,8}(?:血量|收益|伤害|强度|收入)/;
   var NERF_RE = /削弱|削\d|降低|减少|下调|限制|延后|缩短|下降/;
   var RULES = [
     ['fix',    /修复|修正|修好|解决/],
